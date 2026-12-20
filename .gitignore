@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Data, checkpoints, and logs
+data/*.bin
+data/wikitext103/
+data/fineweb_edu/
+checkpoints/
+results/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.parquet
+*.jsonl
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flint-egam"
+version = "1.0.0"
+description = "Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall (ICLR 2027)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Si Yong Lee", email = "siyong.lee@stonybrook.edu" },
+    { name = "Ryangjin Lee" },
+    { name = "Yoon Seok Yang", email = "yoonseok.yang@sunykorea.ac.kr" },
+]
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+data = [
+    "datasets>=2.18",
+    "huggingface-hub>=0.23",
+    "pyarrow>=15.0",
+    "transformers>=4.40",
+]
+fla = [
+    "flash-linear-attention>=0.5.0",
+]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["flint*", "data*"]
