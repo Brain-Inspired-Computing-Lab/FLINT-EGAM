@@ -4,6 +4,10 @@
 
 **ICLR 2027**
 
+[![Project Page](https://img.shields.io/badge/Project%20Page-FLINT--EGAM-0E6B53?style=flat-square)](https://brain-inspired-computing-lab.github.io/FLINT-EGAM/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.38664-b31b1b?style=flat-square)](https://arxiv.org/abs/2612.38664)
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-1F3666?style=flat-square)](https://arxiv.org/abs/2612.38664)
+
 ---
 
 This repository provides the official PyTorch implementation of **FLINT** and **EGAM**, an event-conditioned recurrent block that separates expensive state-transition work from bounded associative storage:
@@ -23,6 +27,9 @@ This repository provides the official PyTorch implementation of **FLINT** and **
 Si Yong Lee, Ryangjin Lee, and Yoon Seok Yang.
 
 *International Conference on Learning Representations (ICLR)*, 2027.
+
+- **Paper (arXiv):** [arXiv:2612.38664](https://arxiv.org/abs/2612.38664) ([PDF](https://arxiv.org/pdf/2612.38664))
+- **Project Page:** [https://brain-inspired-computing-lab.github.io/FLINT-EGAM/](https://brain-inspired-computing-lab.github.io/FLINT-EGAM/)
 
 ---
 
@@ -179,9 +186,13 @@ If you use FLINT or EGAM in your research, please cite our ICLR 2027 paper:
 
 ```bibtex
 @inproceedings{lee2027pay,
-  title={Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall},
-  author={Lee, Si Yong and Lee, Ryangjin and Yang, Yoon Seok},
-  booktitle={International Conference on Learning Representations (ICLR)},
-  year={2027}
+  title         = {Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall},
+  author        = {Lee, Si Yong and Lee, Ryangjin and Yang, Yoon Seok},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2027},
+  eprint        = {2612.38664},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.38664}
 }
 ```
